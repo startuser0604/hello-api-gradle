@@ -1,4 +1,4 @@
-package com.example.helloapigradle.controller;
+package com.example.hello_api_gradle.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
